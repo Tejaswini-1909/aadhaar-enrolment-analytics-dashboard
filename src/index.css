@@ -1,0 +1,23 @@
+body {
+  margin: 0;
+  background-color: #F9FAF7; 
+  font-family: "Segoe UI", Arial, sans-serif;
+  color:#1F3A5F;
+}
+
+h2, h3, h4 {
+  color: #1F3A5F;
+}
+
+select {
+  border: 1px solid #E5E7EB;
+  border-radius: 6px;
+  padding: 8px;
+  background-color:  #FFFFFF;
+  color: #1F3A5F;
+}
+
+select:focus {
+  outline: none;
+  border-color:  #3B82F6;
+}
