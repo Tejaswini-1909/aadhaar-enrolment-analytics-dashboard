@@ -82,7 +82,22 @@ Deployment: Netlify
 Version Control: Git & GitHub
 
 
-## Disclaimer
-This is a hackathon project using publicly available, aggregated UIDAI data.
+## ⚠️ Disclaimer
+
+This project is developed as part of a hackathon using publicly available, aggregated, and anonymized UIDAI open data.
+It does not use or store any personal, sensitive, or confidential Aadhaar information and is not an official UIDAI application.
+
+## 🏆 Hackathon Readiness Note
+
+This project focuses on:
+
+Correct and ethical use of government open data
+
+Insight-driven analysis over raw data display
+
+Policy relevance and clarity
+
+Stability, simplicity, and explainability
+
 
 
